@@ -27,11 +27,11 @@ for the Finance Research Analyst Internship at Edify Equity (June – July 2026)
 
 | File | Description |
 |------|--------------|
-| `Internship_Completion_Certificate.pdf` | Certificate of completion issued by Edify Equity |
-| `Internship_Report_Vani_Jaiswal.docx` | Full internship report (as per college format) |
-| `PPT_Finance_Research_Analyst_Internship.pdf` | Presentation summarizing the internship |
+| `Vani Jaiswal Completion Certificate.pdf` | Certificate of completion issued by Edify Equity |
+| `Internship_Report_Vani_Jaiswal.pdf` | Full internship report (as per college format) |
+| `Internship_PPT_Vani_Jaiswal.pdf` | Presentation summarizing the internship |
+| `Vani Jaiswal offer letter.pdf` | Offer letter issued by Edify Equity |
 | `README.md` | This file |
-
 ---
 
 ## 🧾 Internship Overview
