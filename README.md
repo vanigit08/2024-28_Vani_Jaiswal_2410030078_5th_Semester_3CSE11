@@ -17,7 +17,7 @@ for the Finance Research Analyst Internship at Edify Equity (June – July 2026)
 | Roll Number   | 2410030078                        |
 | Batch         | 2024–28                           |
 | Semester      | 5th Semester                      |
-| Section       | [your section, e.g. 3CSE3]        |
+| Section       | 3CSE11      |
 | Programme     | B.Tech CSE                        |
 | Institution   | IILM University                   |
 
